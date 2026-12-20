@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8f7f1">
+<title>归航 · 回家的路</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163f43;background:#f8f7f1;font:16px/1.55 "PingFang SC","Microsoft YaHei",sans-serif}
+a,summary{color:inherit;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible,summary:focus-visible{outline:3px solid #b85a29;outline-offset:3px}
+main{max-width:1016px;padding:0 36px;margin:auto}
+header,.brand,summary,.heading,.name,.state,footer,.out{display:flex;align-items:center}
+header,.heading,footer{justify-content:space-between}
+header{height:84px;position:relative;z-index:1}
+.brand{gap:9px;font-size:23px;font-weight:800;letter-spacing:2px}
+.brand small{padding:3px 0 0 3px;font:600 10px/1.1 Georgia,serif;letter-spacing:2px;color:#617873}
+summary{gap:6px;font-size:14px;font-weight:600;padding:8px 13px;border:1px solid #c4d4c9;border-radius:21px}
+summary:hover,details[open] summary{background:#e4eee6}
+summary::-webkit-details-marker{display:none}
+details div{position:absolute;right:0;top:calc(100% - 14px);width:min(300px,100%);padding:18px;border-radius:14px;background:white;font-size:14px;box-shadow:0 10px 40px #183b3526;border:1px solid #e2e6da}
+details p{margin:6px 0}
+.hero{height:250px;position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(#ffdfb5,#fff2ce 69%,#b4d9ca)}
+.scene{position:absolute;right:0;bottom:0;height:100%;width:auto}
+.intro{position:relative;padding:30px 0 0 6%}
+h1,h2,p{margin:0}
+h1{font:800 55px/1.3 "Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;letter-spacing:4px}
+.intro p{color:#385757;margin-top:7px;letter-spacing:.6px}
+.heading{margin:34px 0 15px;gap:10px}
+h2{font-size:21px;letter-spacing:1px}
+time,footer{color:#596e6b;font-size:13px}
+time{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.list{background:#fffefa;border:1px solid #dee4da;border-radius:20px;overflow:hidden}
+.item{display:grid;align-items:center;grid-template-columns:56px minmax(0,1fr) auto auto;gap:18px;padding:21px 25px}
+.item+.item{border-top:1px solid #e7e9df}
+.item:hover{background:#f2f7f1}
+.icon{display:grid;place-items:center;height:56px;background:#dcefe7;color:#176a62;border-radius:17px}
+.c1{background:#ffe8d7;color:#b75629}.c2{background:#e2ebfa;color:#38629b}.c3{background:#f4e6cf;color:#905320}
+.name{font-size:18px;font-weight:700;gap:9px}
+.domain{font:14px/1.35 ui-monospace,Consolas,monospace;color:#596e6b;display:block;margin-top:3px;overflow-wrap:anywhere}
+.state{font-size:13px;gap:7px;color:#93531c}
+.state:before{content:"";height:7px;width:7px;border-radius:50%;background:#db8a33}
+.good{color:#156d5a}.good:before{background:#24977d}
+.wait{color:#5a706e}.wait:before{background:#869b98}
+.out{gap:9px;justify-content:center;border-radius:24px;padding:10px 18px;font-size:14px;font-weight:600;color:#fcfaf2;background:#155955;margin-left:14px}
+.item:hover .out{background:#0a423f}
+.alt{background:#fdfcf6;grid-template-columns:56px minmax(0,1fr) auto auto;padding-block:14px}
+.alt .name{font-size:15px}.alt .domain{font-size:13px}
+.alt .out{color:#165954;background:#e4efea}
+.alt:hover .out{color:white}
+.alt .icon{height:32px;background:none;color:#68827e}
+footer{gap:10px;margin:20px 0 35px;flex-wrap:wrap}
+footer svg{flex-shrink:0}
+@media(max-width:940px){
+.scene{right:-75px}.hero{height:224px}.intro{padding-top:28px}h1{font-size:47px}.intro p{font-size:14px}
+}
+@media(max-width:740px){
+main{padding:0 16px}header{height:68px}.brand{font-size:21px}.brand small{display:none}
+.hero{height:199px;border-radius:19px}.scene{height:84%;right:-61px}
+.intro{padding:25px 0 0 6%}h1{font-size:35px;letter-spacing:2px}.intro p{margin-top:7px;font-size:13px;max-width:14em}
+.heading{margin:24px 1px 12px;align-items:baseline}h2{font-size:18px}time{font-size:11px;gap:3px}
+.item{grid-template-columns:44px minmax(0,1fr) 38px;gap:2px 12px;padding:16px}
+.icon,.out{grid-row:1/3}.icon{height:44px;border-radius:13px}.icon svg{width:26px}
+.out{grid-column:3;width:38px;height:38px;margin:0;padding:0}.out span{display:none}
+.name{font-size:16px}.domain,.alt .domain{font-size:12px}.state{grid-column:2;font-size:11px;margin-top:2px}
+.state:before{width:6px;height:6px}.alt{padding-block:12px}footer{font-size:12px;margin:15px 2px 24px}
+}
+@media(max-width:480px){
+.hero{height:194px}.scene{height:75%;right:-55px}.intro p{max-width:10em;text-wrap:balance}
+}
+@media(max-width:375px){
+main{padding:0 12px}.hero{height:184px}.intro{padding-top:20px}h1{font-size:31px}
+.scene{height:70%;right:-52px}.intro p{font-size:12px}.item{gap:2px 8px;padding:14px 11px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#155955"/><path d="M6 23 19 5v14zm16-12 8 12-8-3z" fill="#fff2cf"/><path d="M6 26q5-4 12-1t12-1" stroke="#f7a263" stroke-width="2" fill="none" stroke-linecap="round"/></svg>归航<small>HOME<br>PORT</small></div>
+<details><summary><svg width="16" height="17" viewBox="0 0 18 20" aria-hidden="true"><path d="M3 18V4q0-2 2-2h8q2 0 2 2v14l-6-4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" fill="none"/></svg>收藏此页</summary>
+<div><strong>将归航加入书签</strong><p>手机打开浏览器菜单或分享按钮，选择“添加书签”或“添加到主屏幕”。</p><p>电脑按 Ctrl + D，Mac 按 ⌘ + D。</p></div>
+</details>
+</header>
+<section class="hero">
+<svg class="scene" viewBox="0 0 960 250" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#87c6be"/><stop offset="1" stop-color="#318e91"/></linearGradient>
+<linearGradient id="light"><stop stop-color="#ffe9bf" stop-opacity="0"/><stop offset=".58" stop-color="#fff6ce" stop-opacity=".88"/><stop offset="1" stop-color="#ffe7b2" stop-opacity="0"/></linearGradient>
+<linearGradient id="haze" x2="0" y2="1"><stop stop-color="#fff0cc" stop-opacity="0"/><stop offset="1" stop-color="#fff0cc"/></linearGradient>
+<g id="pine"><path d="M0 0 9-18 6-16 12-31 9-29 15-46 21-29 18-31 24-16 21-18 30 0Z"/><path d="M13-3h4V5h-4z"/></g>
+<path id="gull" d="M0 1Q6-1 11 5Q15-1 23-1" stroke="#31555a" fill="none" stroke-linecap="round" stroke-width="2.4"/>
+</defs>
+<circle cx="614" cy="132" r="55" fill="#ff9b54"/><path fill="url(#haze)" d="M0 80h960v86H0z"/>
+<g fill="#fff5d9" opacity=".85"><path d="M307 86h241q-11-8-37-6-20-12-36-9-24-24-54 2-20-7-39 6-49 0-75 7"/><path d="M691 70h269V38q-62-23-94 8-37-9-60 9-55-1-115 15"/><path d="M512 115h121q-18-5-52-5-22-11-41-1-13-2-28 6"/></g>
+<path fill="#d7d8b3" d="m0 178 210-5 128-26 42 4 66-13 60 18 42-6 55 13 74-27 48 1 51-21 59 18 125-46v107H0"/>
+<path fill="#9bbeb0" d="m0 168 100-10 71 13 62-12 63 2 37-7 91 14 60-12 55 8 33 12 46-5 59-12 59-4 87-29 137 18v58H0"/>
+<path fill="url(#water)" d="M0 175h960v75H0z"/>
+<path fill="url(#light)" d="M450 175h260l120 75H373z"/>
+<g fill="#fff5c6"><path d="m570 178 114 2-163 5 99-5zm-34 16 104-5 45 4-55 1-68 4zm-33 11 146-6-73 7zm36 10 151-7-111 9zm-9 10 100-5 56 3-116 5zm-31 18 144-8-24 6z"/><path d="m7 192 300-5 76 2-130 4zm202 22 178-4-54 5zm-132 17 204-4-105 7z"/></g>
+<path fill="#528f87" d="M0 131q60 10 120 32l93 14 82 7H0z"/>
+<path fill="#2c726f" d="m0 153 64 6 16 7 37 6 49 16H0z"/>
+<g fill="#246861" transform="translate(-15 38) scale(.8)"><use href="#pine" x="42" y="164"/><use href="#pine" transform="translate(72 171) scale(.65)"/><use href="#pine" transform="translate(14 158) scale(1.15)"/></g>
+<g transform="translate(442 176)"><path d="m-25 22 52-3-9 8h-34z" fill="#234554"/><path d="M0 21v-47" stroke="#2f666b" stroke-width="2"/><path d="M-3-23v39h-21z" fill="#fffbdf"/><path d="M3-15 20 14 3 15z" fill="#e37648"/></g>
+<g transform="translate(815 153)">
+<path d="m-21 0 10-82h22L22 0" fill="#fffbe2"/><path d="m-1-82 2 82h21L11-82z" fill="#ead9b8"/>
+<path d="m-16-41 30-20 2 17-34 22zm-5 35 39-23 3 16L0 0h-21z" fill="#d75336"/>
+<path d="M-13-80v-19h26v19" fill="#1d5256"/><path fill="#ffe490" d="M-10-95h5v11h-5zm8 0h6v11h-6zm9 0h3v11H7z"/>
+<path fill="#c45234" d="M-17-99 0-111 17-99z"/>
+<path stroke="#234e50" fill="none" d="M0-110v-6M-19-84h38v6h-38zM-19-78h38" stroke-width="2"/>
+<path fill="#20464a" d="M-19-78h38l-5 5h-28zM-5-65h5v9h-5zm3 65v-13q5-5 10 0V0z"/>
+<path d="M-72 3v-21h45V3z" fill="#fff6d8"/><path d="M-44-18v21h25v-21l-12-12z" fill="#e1dfc5"/><path fill="#c65534" d="m-76-17 11-14h35l-12 14z"/><path fill="#20464a" d="M-64-12h6v7h-6zm11 0h6v7h-6zm18 2h7V3h-7z"/>
+</g>
+<path fill="#4f836e" d="m655 183 48-21 48-9 58-4 60-16 91-34v106z"/>
+<g fill="#20605a"><use href="#pine" x="840" y="147"/><use href="#pine" transform="translate(861 143) scale(1.25)"/><use href="#pine" transform="translate(891 145) scale(1.77)"/><use href="#pine" transform="translate(922 125) scale(1.32)"/><use href="#pine" x="716" y="163"/><use href="#pine" transform="translate(696 168) scale(.7)"/></g>
+<path fill="#245559" d="m609 205 37-14 57-15 40-11 28 1 23-11 65-8 30-17 71-7v127H692l63-22 6-22z"/>
+<path fill="#143e47" d="m674 250 43-14 36-3 43-30 32-7 51-35 81-15v104z"/>
+<path fill="#367570" d="m660 207 42-21 44-7-30 18zm119 19 67-38-29 28zM369 239l40-5-10 6zM0 235l86 5 52 10H0z"/>
+<use href="#gull" transform="translate(661 70) rotate(-10)"/><use href="#gull" transform="translate(697 47) scale(.8)"/><use href="#gull" transform="translate(620 52) scale(.6)"/>
+</svg>
+<div class="intro"><h1>回家的路</h1><p>收藏这一页，<wbr>随时找到常用站点。</p></div>
+</section>
+<div class="heading"><h2>站点入口</h2><time>上次检测 2026-12-20 17:47</time></div>
+<section class="list" aria-label="站点入口">
+<a class="item" href="https://51cg.1o0q7h.lol/" target="_blank" rel="noopener noreferrer"><span class="icon c0"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="16" cy="16" r="12"/><path d="m22 10-4 8-8 4 4-8z"/></svg></span><span><span class="name">51 吃瓜</span><span class="domain">51cg.1o0q7h.lol</span></span><span class="state warn">部分线路较慢</span><span class="out"><span>进入</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
+<a class="item" href="https://91cg.3z0g0f.lol/" target="_blank" rel="noopener noreferrer"><span class="icon c1"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 23H7a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-8l-8 5zM10 12h12m-12 5h7"/></svg></span><span><span class="name">91 吃瓜</span><span class="domain">91cg.3z0g0f.lol</span></span><span class="state good">三网抽测通过</span><span class="out"><span>进入</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
+<a class="item" href="https://porna.1o0q7h.lol/" target="_blank" rel="noopener noreferrer"><span class="icon c2"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="6" rx="5" width="26" height="20"/><path d="M13 11v10l8-5z"/></svg></span><span><span class="name">91 Porna</span><span class="domain">porna.1o0q7h.lol</span></span><span class="state good">三网抽测通过</span><span class="out"><span>进入</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
+<a class="item alt" href="https://porna-a.1o0q7h.lol/" target="_blank" rel="noopener noreferrer"><span class="icon c2"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v11q0 5 5 5h14m-6-6 6 6-6 6"/></svg></span><span><span class="name">91 Porna · 备用 1</span><span class="domain">porna-a.1o0q7h.lol</span></span><span class="state good">三网抽测通过</span><span class="out"><span>进入</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
+<a class="item alt" href="https://porna-b.1o0q7h.lol/" target="_blank" rel="noopener noreferrer"><span class="icon c2"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v11q0 5 5 5h14m-6-6 6 6-6 6"/></svg></span><span><span class="name">91 Porna · 备用 2</span><span class="domain">porna-b.1o0q7h.lol</span></span><span class="state good">三网抽测通过</span><span class="out"><span>进入</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M4 4h12v12"/></svg></span></a>
+</section>
+<footer><span>每 4 小时检查一次 · 北京时间</span><svg width="46" height="15" viewBox="0 0 46 15" aria-hidden="true"><path d="M1 3q5 5 11 0 5 5 11 0 5 5 11 0 5 5 11 0M1 10q5 5 11 0 5 5 11 0 5 5 11 0 5 5 11 0" fill="none" stroke="#70928d" stroke-width="1.7"/></svg></footer>
+</main>
+</body>
+</html>
